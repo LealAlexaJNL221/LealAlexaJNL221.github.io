@@ -1,28 +1,72 @@
 /*This is the CSS page for our final template.*/
 
-.footer p { /* This is how you add styles for only the p text within the footer. */
-	background-color: #cccccc;
+
+.footer p { /* This is how you add styles for only the p text within the footer. */;
+	background-color: #F68E5F;
 	text-align: center;
 	font-size: 20px;
 	margin-bottom: 0;
 }
-.header {
+ p { /* This is how you add styles for only the p text within the footer. */;
+	font-family: 'Times New Roman', serif;
+	font-size: 20px;
+}
+header {
 	height: auto;
 	font-weight: bold;
 	font-size: 50px;
 	text-align: center;
 	font-family: 'Georgia', serif;
-	background-color: black;
+	background-color: #F68E5F;
+	color: #324376;
 }
+
+h1 {
+	text-align: center;
+
+}
+
+h2 {
+	text-align: center;
+	font-size: 40px;
+}
+
 h4 {
 	font-style: italic;
-	font-size: 40px;
+	font-size: 30px;
 	font-family: 'Georgia', serif;
+	text-align: center;
 }
 h3 {
 	font-size: 30px;
 }
 
+img {
+	float: right;
+.margin-right: 5%;
+.margin-left: 5%;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+.back-to-top {
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	background-color: #324376;
+	color: whitesmoke;
+	Padding: 12px 20px;
+	border-radius: 8px;
+	text-decoration: none;
+	font-size: 16px;
+
+}
+
+.back-to-top:hover {
+	background-color: gray;
+}
 
 /*Don't worry about this section yet*/
 @media only screen and (max-width: 767px)
@@ -39,3 +83,8 @@ h3 {
  	margin-right: 10px;
  }
 }
+
+
+
+
+
