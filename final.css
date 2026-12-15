@@ -1,0 +1,240 @@
+/*final Project CSS*/
+/*General Page Layou*/
+
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	background-color: #ffffff;
+	color: #292929;
+}
+
+section {
+	max-width: 850px;
+	margin: 35px auto;
+	padding: 0 25px;
+}
+
+/*Article text*/
+
+p {
+	font-family: 'Georgia', sans-serif;
+	font-size: 19px;
+	line-height: 1.8;
+}
+
+/*header*/
+
+header {
+	height: auto;
+	text-align: center;
+	font-family: 'Georgia', serif;
+	background-color: #F68E5F;
+	color: #324376;
+	padding: 40px 25px;
+	border-radius: 5px;
+}
+
+.category {
+	font-family: 'Poppins', sans-serif;
+	font-size: 13px;
+	letter-spacing: 2px;
+	font-weight: bold;
+}
+
+h1 {
+	text-align: center;
+	font-size: 48px;
+	line-height: 1.2;
+	margin: 20px 0;
+}
+
+header h2 {
+	text-align: center;
+	font-size: 22px;
+	font-weight: normal;
+	line-height: 1.5;
+}
+
+h4 {
+	font-style: italic;
+	cont-size: 16px;
+	font-family: 'Georgia', sans-serif;
+	text-align: center;
+}
+
+/*Article subheadings*/
+
+h3 {
+	font-family: Poppins, sans-serif;
+	font-size: 28px;
+	color: #324376;
+	margin-top: 40px;
+	margin-bottom: 15px;
+}
+
+/*Key statistics*/
+
+.statistics {
+	display: flex;
+	flex-direction: row;
+	gap: 15px;
+	margin: 30px 0;
+}
+
+.stat {
+	flex: 1;
+	background-color: #f4f5f8;
+	border-top: 5px solid #F68E5F;
+	padding: 20px;
+	text-align: center;
+}
+
+.stat h2 {
+	font-family: Poppins, sans-serif;
+	color: #324376;
+	font-size: 32px;
+	margin: 0;
+}
+
+.stat p {
+	font-family: Poppins, sans-serif;
+	font-size: 14px;
+	line-height: 1.5;
+	margin-bottom: 0;
+}
+
+/*images*/
+
+img {
+	max-width: 100%;
+	height: auto;
+	display: block;
+	margin: 20px auto;
+}
+
+/*Datawrapper Charts*/
+
+.chart {
+	width: 100%;
+	margin: 35px 0;
+}
+
+iframe {
+	max-width: 100%;
+	border: none;
+}
+
+/*Links*/
+
+a {
+	color: #324376;
+}
+
+a:hover {
+	color: #b34d20;
+}
+
+/*About the data selection*/
+
+.methodology {
+	background-color: #f4f5f8;
+	border-left: 5px solid #F68E5F;
+	padding: 25px;
+	margin-top: 40px;
+}
+
+.methodology h3 {
+	margin-top: 0;
+}
+
+.methodology p {
+	font-size: 16px;
+}
+
+/*Footer*/
+
+.footer {
+	background-color: #192e42;
+	color: white;
+	text-align: center;
+	padding: 30px 20px 80px;
+	margin-top: 50px;
+}
+
+.footer p {
+	font-family: Poppins, sans-serif;
+	font-size: 12px;
+	line-height: 1.5;
+	margin: 5px 0;
+}
+
+/*Back to top button*/
+
+.back-to-top {
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	background-color: #324376;
+	color: whitesmoke;
+	padding: 12px 20px;
+	border-radius: 8px;
+	text-decoration: none;
+	font-family: Poppins, sans-serif;
+	font-size: 14px;
+}
+
+.back-to-top:hover {
+	background-color: #F68E5F;
+	color: #324376;
+}
+
+/*Responsive Mobile Layout*/
+
+@media only screen and (max-width: 767px) {
+
+	section {
+		padding: 0 15px;
+		margin: 20px auto;
+	}
+
+	header {
+		padding: 25px 15px;
+	}
+
+	h1 {
+		font-size: 32px;
+	}
+	
+	header h2 {
+		font-size: 18px;
+	}
+
+	h3 {
+		font-size: 23px;
+	}
+
+	p {
+		font-size: 17px;
+	}
+
+	.statistics {
+		flex-direction: column;
+	}
+
+	iframe {
+		max-width: 100%;
+	}
+
+	.back-to-Top {
+		font-size: 12px;
+		padding: 10 15px;
+	}
+}
